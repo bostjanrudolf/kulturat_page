@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KULTURAT</title>
+<meta name="description" content="Svetovanje, kuriranje in strateško upravljanje na področju kulture, umetnosti in kulturne dediščine.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&family=Questrial&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #40c1e0;
+    --ink: #111;
+    --pad: clamp(1.5rem, 6.3vw, 4.5rem);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 300;
+    font-size: clamp(0.95rem, 1.25vw, 1.1rem);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: clamp(2.5rem, 9vh, 6rem);
+    padding: var(--pad);
+  }
+  h1 {
+    margin: 0;
+    font-family: "AvantGarde-Book", "ITC Avant Garde Gothic Book", "ITC Avant Garde Gothic", "Avant Garde", "URW Gothic", "Century Gothic", "Questrial", sans-serif;
+    font-weight: 400;
+    font-size: clamp(3rem, 8.2vw, 7rem);
+    line-height: 1;
+    letter-spacing: -0.01em;
+  }
+  .tagline {
+    margin: 0 0 0 auto;
+    max-width: 34em;
+    text-align: right;
+  }
+  .about {
+    margin: 0;
+    text-align: justify;
+    hyphens: auto;
+  }
+  footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 2rem;
+    font-size: 0.8em;
+    line-height: 1.45;
+  }
+  footer p, footer h2, footer ul { margin: 0; }
+  footer h2 { font-size: 1em; font-weight: 400; }
+  footer ul { padding: 0; list-style: none; margin-top: 0.6em; }
+  .contact { text-align: right; }
+  a { color: inherit; text-underline-offset: 0.2em; }
+  a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  @media (max-width: 640px) {
+    footer { flex-direction: column-reverse; align-items: flex-start; }
+    .contact { text-align: left; }
+    .tagline { text-align: left; margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>KULTURAT</h1>
+    </header>
+
+    <main>
+      <p class="tagline">Svetovanje, kuriranje in strateško upravljanje na področju kulture, umetnosti in kulturne dediščine.</p>
+    </main>
+
+    <section>
+      <p class="about">Pod imenom KULTURAT združujem večletne izkušnje pri delu s sodobno umetnostjo ter razvojem in prilagojeno ponovno rabo kulturne infrastrukture in dediščine. Svoje znanje usmerjam v pripravo upravljavskih načrtov, kuriranje razstav in dogodkov ter pisanje in urejanje strokovnih ter avtorskih besedil.</p>
+    </section>
+
+    <footer>
+      <p>© 2026 KULTURAT, kuriranje in svetovanje, Vesna Pajić s.p.</p>
+      <div class="contact">
+        <h2>Kontakt in podatki</h2>
+        <p>KULTURAT, kuriranje in svetovanje, Vesna Pajić s.p.</p>
+        <ul>
+          <li>Lokacija: Koper, Slovenija</li>
+          <li>E-pošta: <a href="mailto:p.vesna@protonmail.com">p.vesna@protonmail.com</a></li>
+          <li>Telefon: <a href="tel:+38631679305">+386 31 679 305</a></li>
+        </ul>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
